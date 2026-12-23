@@ -1,6 +1,8 @@
 # marvim-miniapp
 
-A [Telegram Mini App](https://core.telegram.org/bots/webapps) with a date and time picker for a bot's reminders. It replaces typing dates in chat with a native picker. The interface is in Portuguese.
+A [Telegram Mini App](https://core.telegram.org/bots/webapps) with a date and time picker for the reminders of [Marvim](https://github.com/RaphaeLogico/Marvim), a personal assistant bot. It replaces typing dates in chat with a native picker. The interface is in Portuguese.
+
+<img src="docs/screenshot.png" width="400" alt="Date and time picker with an Agendar button">
 
 ## How it works
 
