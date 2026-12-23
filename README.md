@@ -27,3 +27,7 @@ The bot validates the data again. The check in the page only saves a round trip.
 ## Running it
 
 Serve `index.html` over HTTPS and set its URL as the `web_app` of a keyboard button in your bot. Outside Telegram, the page shows a message and disables the button.
+
+## License
+
+[MIT](LICENSE)
